@@ -7,7 +7,7 @@
     "@testing-library/react": "^9.4.0",
     "@testing-library/user-event": "^7.2.1",
     "bootstrap": "^4.4.1",
-    "fomantic-ui": "^2.8.3",
+    "fomantic-ui": "^2.9.4",
     "google-map-react": "^1.1.5",
     "google-maps-react": "^2.0.2",
     "npm-font-open-sans": "^1.1.0",
